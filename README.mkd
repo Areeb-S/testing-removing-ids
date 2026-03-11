@@ -1,0 +1,12 @@
+# Testing code to remove IDs from pushes
+
+IDs are Alphanumeric values of size 10 e.g 22VX97INL5
+
+Creates 5 files, each in their own directory.
+
+- inst/test1/test1.sqli - No IDs
+- inst/test2/test2.sql - ID without quotes
+- inst/test3/test3.sql - ID with quotes, with other lines
+- inst/test4/test4.sql - ID with quotes, single line
+- inst/test5/test5.sql - Empty file
+
